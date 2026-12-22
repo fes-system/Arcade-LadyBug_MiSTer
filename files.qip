@@ -28,7 +28,6 @@ set_global_assignment -name VHDL_FILE rtl/ladybug_rgb.vhd
 set_global_assignment -name VHDL_FILE rtl/ladybug_res.vhd
 set_global_assignment -name VHDL_FILE rtl/ladybug_machine.vhd
 set_global_assignment -name VHDL_FILE rtl/ladybug_gpio.vhd
-set_global_assignment -name VHDL_FILE rtl/ladybug_dip_pack.vhd
 set_global_assignment -name VHDL_FILE rtl/ladybug_cpu_unit.vhd
 set_global_assignment -name VHDL_FILE rtl/ladybug_counter.vhd
 set_global_assignment -name VHDL_FILE rtl/ladybug_clk.vhd
