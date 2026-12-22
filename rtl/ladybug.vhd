@@ -46,7 +46,6 @@ library ieee;
 library ieee;
 	use ieee.numeric_std.all;
 
-use work.ladybug_dip_pack.all;
 
 entity ladybug is
 port (
@@ -200,12 +199,10 @@ begin
 	);
 
 	-----------------------------------------------------------------------------
-	-- Building the DIP Switches - see file ladybug_dip_pack.vhd
+	-- FES: DIP block 1 comes from the MRA, and block 2 sets the price of a game.
+	-- Its value was in ladybug_dip_pack.vhd, which carries no licence.
 	-----------------------------------------------------------------------------
---	dip_block_1_s <= lb_dip_block_1_c; -- Lady Bug
---	dip_block_1_s <= do_dip_block_1_c; -- Dorodon
---	dip_block_1_s <= ca_dip_block_1_c; -- Cosmic Avenger
-	dip_block_2_s <= price_dip_block_2_c; -- Common for all games (coins per game pricing)
+	dip_block_2_s <= x"FF"; -- 1 coin 1 credit in both chutes
 
 	-----------------------------------------------------------------------------
 	-- Game ROMs
@@ -220,7 +217,7 @@ begin
 	rom_char_u_cs   <= '1' when dn_addr(15 downto 12)=X"9"  else '0';
 	rom_download    <= '1' when dn_wr = '1' and dn_index(7 downto 0) = "00000000" else '0';
 
-	inst_rom_spritel : work.dpram generic map (12,8)
+	inst_rom_spritel : entity work.dpram generic map (12,8)
 	port map
 	(
 		clock_a   => clk_20mhz_s,
@@ -233,7 +230,7 @@ begin
 		q_b       => rom_sprite_d_s( 7 downto 0)
 	);
 
-	inst_rom_spriteu : work.dpram generic map (12,8)
+	inst_rom_spriteu : entity work.dpram generic map (12,8)
 	port map
 	(
 		clock_a   => clk_20mhz_s,
@@ -246,7 +243,7 @@ begin
 		q_b       => rom_sprite_d_s( 15 downto 8)
 	);
 
-	inst_rom_charl : work.dpram generic map (12,8)
+	inst_rom_charl : entity work.dpram generic map (12,8)
 	port map
 	(
 		clock_a   => clk_20mhz_s,
@@ -259,7 +256,7 @@ begin
 		q_b       => rom_char_d_s( 7 downto 0)
 	);
 
-	inst_rom_charu : work.dpram generic map (12,8)
+	inst_rom_charu : entity work.dpram generic map (12,8)
 	port map
 	(
 		clock_a   => clk_20mhz_s,
@@ -272,7 +269,7 @@ begin
 		q_b       => rom_char_d_s(15 downto 8)
 	);
 
-	inst_rom_cpu1 : work.dpram generic map (13,8)
+	inst_rom_cpu1 : entity work.dpram generic map (13,8)
 	port map
 	(
 		clock_a   => clk_20mhz_s,
@@ -285,7 +282,7 @@ begin
 		q_b       => rom_cpu_d1
 	);
 	
-	inst_rom_cpu2 : work.dpram generic map (13,8)
+	inst_rom_cpu2 : entity work.dpram generic map (13,8)
 	port map
 	(
 		clock_a   => clk_20mhz_s,
@@ -298,7 +295,7 @@ begin
 		q_b       => rom_cpu_d2
 	);
 
-	inst_rom_cpu3 : work.dpram generic map (13,8)
+	inst_rom_cpu3 : entity work.dpram generic map (13,8)
 	port map
 	(
 		clock_a   => clk_20mhz_s,
