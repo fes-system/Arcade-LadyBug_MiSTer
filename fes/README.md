@@ -14,6 +14,8 @@ an upstream file is marked `FES:` with its reason.
 - `rtl/ladybug_dip_pack.vhd` is removed, as it carries no licence. The core
   used one value from it, the price of a game, which `rtl/ladybug.vhd` now
   sets.
+- `rtl/ladybug_char.vhd` resets the pixel counter that makes the horizontal
+  blanking. Left out of the reset, it made the reset a clock enable too.
 - `Arcade-LadyBug.sv` takes emu's ports from `sys/emu_ports.vh`, as newer
   upstream cores do. Upstream lists an older set by hand.
 - `Arcade-LadyBug.sv` and `rtl/hiscore.v` declare a few signals before their
