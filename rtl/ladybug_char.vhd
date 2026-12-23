@@ -672,6 +672,7 @@ begin
   begin
     if por_n_i = '0' then
       hbl_q <= '0';
+      hcnt  <= 0; -- FES: reset with hbl_q, so the reset is not a clock enable
     elsif clk_20mhz_i'event and clk_20mhz_i = '1' then
 		if clk_en_5mhz_i = '1' then
 			if hcnt /= 255 then
