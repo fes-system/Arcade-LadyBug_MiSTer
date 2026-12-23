@@ -1,0 +1,300 @@
+{
+  "expression": "BSD-3-Clause AND GPL-2.0-or-later AND GPL-3.0-or-later",
+  "files": [
+    {
+      "basis": "header",
+      "copyright": [
+        "Copyright (C) 2017 Sorgelig"
+      ],
+      "license": "GPL-2.0-or-later",
+      "path": "Arcade-LadyBug.sv"
+    },
+    {
+      "basis": "header",
+      "copyright": [
+        "Copyright (c) 2001-2002 Daniel Wallner (jesus@opencores.org)"
+      ],
+      "license": "BSD-3-Clause",
+      "path": "rtl/cpu/T80.vhd"
+    },
+    {
+      "basis": "header",
+      "copyright": [
+        "Copyright (c) 2001-2002 Daniel Wallner (jesus@opencores.org)"
+      ],
+      "license": "BSD-3-Clause",
+      "path": "rtl/cpu/T80_ALU.vhd"
+    },
+    {
+      "basis": "header",
+      "copyright": [
+        "Copyright (c) 2001-2002 Daniel Wallner (jesus@opencores.org)"
+      ],
+      "license": "BSD-3-Clause",
+      "path": "rtl/cpu/T80_MCode.vhd"
+    },
+    {
+      "basis": "header",
+      "copyright": [
+        "Copyright (c) 2001-2002 Daniel Wallner (jesus@opencores.org)"
+      ],
+      "license": "BSD-3-Clause",
+      "path": "rtl/cpu/T80_Pack.vhd"
+    },
+    {
+      "basis": "header",
+      "copyright": [
+        "Copyright (c) 2002 Daniel Wallner (jesus@opencores.org)"
+      ],
+      "license": "BSD-3-Clause",
+      "path": "rtl/cpu/T80_Reg.vhd"
+    },
+    {
+      "basis": "header",
+      "copyright": [
+        "Copyright (c) 2001-2002 Daniel Wallner (jesus@opencores.org)"
+      ],
+      "license": "BSD-3-Clause",
+      "path": "rtl/cpu/T80a.vhd"
+    },
+    {
+      "basis": "header",
+      "copyright": [],
+      "license": "GPL-3.0-or-later",
+      "path": "rtl/dpram.vhd"
+    },
+    {
+      "basis": "header",
+      "copyright": [
+        "Copyright (c) 2021 Alan Steremberg",
+        "Copyright (c) 2021 Jim Gregory"
+      ],
+      "license": "GPL-3.0-or-later",
+      "path": "rtl/hiscore.v"
+    },
+    {
+      "basis": "header",
+      "copyright": [],
+      "license": "BSD-3-Clause",
+      "path": "rtl/ladybug.vhd"
+    },
+    {
+      "basis": "header",
+      "copyright": [
+        "Copyright (c) 2005, Arnim Laeuger (arnim.laeuger@gmx.net)"
+      ],
+      "license": "BSD-3-Clause",
+      "path": "rtl/ladybug_addr_dec.vhd"
+    },
+    {
+      "basis": "header",
+      "copyright": [
+        "Copyright (c) 2005, Arnim Laeuger (arnim.laeuger@gmx.net)"
+      ],
+      "license": "BSD-3-Clause",
+      "path": "rtl/ladybug_char.vhd"
+    },
+    {
+      "basis": "header",
+      "copyright": [
+        "Copyright (c) 2005, Arnim Laeuger (arnim.laeuger@gmx.net)"
+      ],
+      "license": "BSD-3-Clause",
+      "path": "rtl/ladybug_chute.vhd"
+    },
+    {
+      "basis": "header",
+      "copyright": [
+        "Copyright (c) 2005, Arnim Laeuger (arnim.laeuger@gmx.net)"
+      ],
+      "license": "BSD-3-Clause",
+      "path": "rtl/ladybug_chutes.vhd"
+    },
+    {
+      "basis": "header",
+      "copyright": [
+        "Copyright (c) 2005, Arnim Laeuger (arnim.laeuger@gmx.net)"
+      ],
+      "license": "BSD-3-Clause",
+      "path": "rtl/ladybug_clk.vhd"
+    },
+    {
+      "basis": "header",
+      "copyright": [
+        "Copyright (c) 2005, Arnim Laeuger (arnim.laeuger@gmx.net)"
+      ],
+      "license": "BSD-3-Clause",
+      "path": "rtl/ladybug_counter.vhd"
+    },
+    {
+      "basis": "header",
+      "copyright": [
+        "Copyright (c) 2005, Arnim Laeuger (arnim.laeuger@gmx.net)"
+      ],
+      "license": "BSD-3-Clause",
+      "path": "rtl/ladybug_cpu_unit.vhd"
+    },
+    {
+      "basis": "header",
+      "copyright": [
+        "Copyright (c) 2005, Arnim Laeuger (arnim.laeuger@gmx.net)"
+      ],
+      "license": "BSD-3-Clause",
+      "path": "rtl/ladybug_gpio.vhd"
+    },
+    {
+      "basis": "header",
+      "copyright": [
+        "Copyright (c) 2005, Arnim Laeuger (arnim.laeuger@gmx.net)"
+      ],
+      "license": "BSD-3-Clause",
+      "path": "rtl/ladybug_machine.vhd"
+    },
+    {
+      "basis": "header",
+      "copyright": [
+        "Copyright (c) 2005, Arnim Laeuger (arnim.laeuger@gmx.net)"
+      ],
+      "license": "BSD-3-Clause",
+      "path": "rtl/ladybug_rams.vhd"
+    },
+    {
+      "basis": "header",
+      "copyright": [
+        "Copyright (c) 2005, Arnim Laeuger (arnim.laeuger@gmx.net)"
+      ],
+      "license": "BSD-3-Clause",
+      "path": "rtl/ladybug_res.vhd"
+    },
+    {
+      "basis": "header",
+      "copyright": [
+        "Copyright (c) 2005, Arnim Laeuger (arnim.laeuger@gmx.net)"
+      ],
+      "license": "BSD-3-Clause",
+      "path": "rtl/ladybug_rgb.vhd"
+    },
+    {
+      "basis": "header",
+      "copyright": [
+        "Copyright (c) 2005, Arnim Laeuger (arnim.laeuger@gmx.net)"
+      ],
+      "license": "BSD-3-Clause",
+      "path": "rtl/ladybug_sprite.vhd"
+    },
+    {
+      "basis": "header",
+      "copyright": [
+        "Copyright (c) 2005, Arnim Laeuger (arnim.laeuger@gmx.net)"
+      ],
+      "license": "BSD-3-Clause",
+      "path": "rtl/ladybug_sprite_ctrl.vhd"
+    },
+    {
+      "basis": "header",
+      "copyright": [
+        "Copyright (c) 2005, Arnim Laeuger (arnim.laeuger@gmx.net)"
+      ],
+      "license": "BSD-3-Clause",
+      "path": "rtl/ladybug_video_timing.vhd"
+    },
+    {
+      "basis": "header",
+      "copyright": [
+        "Copyright (c) 2005, Arnim Laeuger (arnim.laeuger@gmx.net)"
+      ],
+      "license": "BSD-3-Clause",
+      "path": "rtl/ladybug_video_unit.vhd"
+    },
+    {
+      "basis": "header",
+      "copyright": [
+        "Copyright (c) 2021 Jim Gregory"
+      ],
+      "license": "GPL-3.0-or-later",
+      "path": "rtl/pause.v"
+    },
+    {
+      "basis": "header",
+      "copyright": [
+        "Copyright (c) 2005, Arnim Laeuger (arnim.laeuger@gmx.net)"
+      ],
+      "license": "BSD-3-Clause",
+      "path": "rtl/sound/ladybug_sound_unit.vhd"
+    },
+    {
+      "basis": "header",
+      "copyright": [
+        "Copyright (c) 2005, 2006, Arnim Laeuger (arnim.laeuger@gmx.net)"
+      ],
+      "license": "BSD-3-Clause",
+      "path": "rtl/sound/sn76489/sn76489_attenuator.vhd"
+    },
+    {
+      "basis": "header",
+      "copyright": [
+        "Copyright (c) 2005, Arnim Laeuger (arnim.laeuger@gmx.net)"
+      ],
+      "license": "BSD-3-Clause",
+      "path": "rtl/sound/sn76489/sn76489_clock_div.vhd"
+    },
+    {
+      "basis": "header",
+      "copyright": [
+        "Copyright (c) 2005, 2006, Arnim Laeuger (arnim.laeuger@gmx.net)"
+      ],
+      "license": "BSD-3-Clause",
+      "path": "rtl/sound/sn76489/sn76489_latch_ctrl.vhd"
+    },
+    {
+      "basis": "header",
+      "copyright": [
+        "Copyright (c) 2005, 2006, Arnim Laeuger (arnim.laeuger@gmx.net)"
+      ],
+      "license": "BSD-3-Clause",
+      "path": "rtl/sound/sn76489/sn76489_noise.vhd"
+    },
+    {
+      "basis": "header",
+      "copyright": [
+        "Copyright (c) 2005, 2006, Arnim Laeuger (arnim.laeuger@gmx.net)"
+      ],
+      "license": "BSD-3-Clause",
+      "path": "rtl/sound/sn76489/sn76489_tone.vhd"
+    },
+    {
+      "basis": "header",
+      "copyright": [
+        "Copyright (c) 2005, 2006, Arnim Laeuger (arnim.laeuger@gmx.net)"
+      ],
+      "license": "BSD-3-Clause",
+      "path": "rtl/sound/sn76489/sn76489_top.vhd"
+    },
+    {
+      "basis": "header",
+      "copyright": [],
+      "license": "GPL-3.0-or-later",
+      "path": "rtl/spram.vhd"
+    },
+    {
+      "basis": "header",
+      "copyright": [
+        "Copyright (c) 2005, Arnim Laeuger (arnim.laeuger@gmx.net)"
+      ],
+      "license": "BSD-3-Clause",
+      "path": "rtl/ttl_175.vhd"
+    },
+    {
+      "basis": "header",
+      "copyright": [
+        "Copyright (c) 2005, Arnim Laeuger (arnim.laeuger@gmx.net)"
+      ],
+      "license": "BSD-3-Clause",
+      "path": "rtl/ttl_393.vhd"
+    }
+  ],
+  "format": 1,
+  "problems": [],
+  "project": "Arcade-LadyBug",
+  "root_licence_files": []
+}
